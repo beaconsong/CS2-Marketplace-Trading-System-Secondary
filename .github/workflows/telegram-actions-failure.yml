@@ -2,6 +2,7 @@ name: Telegram Actions Failure Alerts
 
 on:
   workflow_run:
+    workflows: ["CSFloat Secondary Health Check", "CSFloat Secondary Monitor", "Unit Tests", "Dispatch Watchdog"]
     types: [completed]
 
 permissions:
